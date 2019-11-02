@@ -55,16 +55,23 @@ pyenv version
 
 ## Create a virtual environment using `virtualenv`
 
+Make sure you have `virtualenv` installed:
+
 ```bash
 pip install virtualenv
-cd <selenium_project_folder>
+```
+
+Go to your project folder and make a new environment:
+
+```bash
 virtualenv ./env
+source env/bin/activate
 ```
 
 ## Install Selenium bindings
 
 ```bash
-./env/bin/pip install selenium
+pip install selenium
 ```
 
 ## Sources
