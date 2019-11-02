@@ -1,4 +1,4 @@
-# Configuring Python 3 in a Mac machine
+# Configuring Selenium for Python 3 in a Mac machine
 
 Mac computers come with Python 2.7 which is [set to retire in January 1st, 2020](https://pythonclock.org). Unfortunately that's the Python version that comes by default and to code with Python 3 Mac users are forced to implement different workarounds to avoid the use of Python 2.
 
