@@ -1,4 +1,4 @@
-# Setting up Selenium in Mac
+# Setting up Web Drivers in Mac
 
 ## Download the drivers for Firefox/Chrome and locate them in `/usr/local/bin`
 
