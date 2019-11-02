@@ -53,6 +53,19 @@ pyenv global 3.7.4
 pyenv version
 ```
 
+## Create a virtual environment using `virtualenv`
+
+```bash
+pip install virtualenv
+cd <selenium_project_folder>
+virtualenv ./env
+```
+
+## Install Selenium bindings
+
+```bash
+./env/bin/pip install selenium
+```
 
 ## Sources
 - https://treehouse.github.io/installation-guides/mac/homebrew
