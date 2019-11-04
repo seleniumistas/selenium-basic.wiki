@@ -1,3 +1,5 @@
+This document describes how to set up JDK on your machine. 
+
 Note: JDK and JRE are two different things. You may have JRE installed on your machine but not JDK, to check if JDK and a correct version is installed properly, follow the instruction in the [Check JDK version](#checkJdkVersion) section.
 
 * Download OpenJDK for your OS. JDK 13: https://jdk.java.net/13/
