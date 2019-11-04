@@ -1,0 +1,1 @@
+This section describes how to set up Maven on your machine. This applies to all platforms. 
