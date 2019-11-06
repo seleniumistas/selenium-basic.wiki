@@ -27,13 +27,15 @@ Make sure you have `virtualenv` installed:
 pip install virtualenv
 ```
 
-<!--
 Go to your project folder and make a new environment:
 
 ```bash
 virtualenv ./env
-source env/bin/activate
+source env/Scripts/activate
 ```
 
--->
-## To Be Continued...
+## Install Selenium bindings
+
+```bash
+pip install selenium
+```
