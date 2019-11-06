@@ -4,7 +4,11 @@ Windows computers don't have any Python version installed, but Python 2.7 is [se
 
 ## Install Python 3
 
-After downloaded the installer, run it. On the first screen, make sure you select the box *"Add Python 3.8 to PATH"* and then, click on **"Install Now"**. Accept the request to make changes in the system and wait until the installer finishes and then click on **"Close"**.
+After downloaded the installer, run it.
+
+On the first screen, make sure you select the box **"Add Python 3.8 to PATH"** and then, click on **"Install Now"**.
+
+Accept the request to make changes in the system and wait until the installer finishes. When it does, click on **"Close"**.
 
 ## Check the default Python version:
 
@@ -14,4 +18,22 @@ Open a terminal (CMD, Powershell, Git Bash or similar) and then type:
 python --version
 ```
 
+
+## Create a virtual environment using `virtualenv`
+
+Make sure you have `virtualenv` installed:
+
+```bash
+pip install virtualenv
+```
+
+<!--
+Go to your project folder and make a new environment:
+
+```bash
+virtualenv ./env
+source env/bin/activate
+```
+
+-->
 ## To Be Continued...
