@@ -11,8 +11,8 @@ But for those who weren't able to go to that workshop, we're collecting in this 
 - [Configuring Selenium for Python 3 in a Mac machine](https://github.com/seleniumistas/selenium-basic/wiki/Configuring-Selenium-for-Python-3-in-a-Mac-machine)
 - [Setting up Web Drivers in Mac](https://github.com/seleniumistas/selenium-basic/wiki/Setting-up-Web-Drivers-in-Mac)
 
-<!--## Setting up your Java environment
+## Setting up your Java environment
 
-- []()
-- []()
+- [Set Up Java Development Kit (JDK) Win Mac](https://github.com/seleniumistas/selenium-basic/wiki/Set-Up-Java-Development-Kit--(JDK)----Win-Mac)
+<!-- - []()
 -->
